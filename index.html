@@ -5,6 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
   <title>Sovereign Capital — Private Media House & Intelligence Network</title>
   <meta name="description" content="An elite private media house and intelligence network for ambitious founders, operators, and wealth builders.">
+  <link rel="icon" type="image/jpeg" href="logo.jpg">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self' https: data:; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; script-src 'self' 'unsafe-inline';">
+  <meta http-equiv="X-Content-Type-Options" content="nosniff">
+  <meta http-equiv="X-Frame-Options" content="DENY">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
@@ -71,14 +75,13 @@
       font-size: 1.1rem;
       letter-spacing: -0.3px;
     }
-    .logo-badge {
-      background: linear-gradient(135deg, var(--emerald), #059669);
-      color: #fff;
-      font-size: 0.75rem;
-      font-weight: 800;
-      padding: 0.25rem 0.5rem;
-      border-radius: 6px;
-      box-shadow: 0 0 14px var(--emerald-glow);
+    .logo-img {
+      width: 36px;
+      height: 36px;
+      border-radius: 8px;
+      border: 1px solid var(--emerald);
+      box-shadow: 0 0 12px var(--emerald-glow);
+      object-fit: cover;
     }
     .nav-links {
       display: flex;
@@ -559,7 +562,7 @@
   <nav>
     <div class="container nav-inner">
       <a href="#" class="logo">
-        <span class="logo-badge">SC</span>
+        <img src="logo.jpg" alt="Sovereign Capital Logo" class="logo-img">
         <span>SOVEREIGN CAPITAL</span>
       </a>
       <button class="menu-toggle" onclick="document.querySelector('.nav-links').classList.toggle('active')" aria-label="Toggle navigation">
